@@ -1,0 +1,15 @@
+[project]
+name = "mcp_travel_editor"
+version = "0.1.0"
+description = "MCP Server for Travel Video Editing"
+authors = [{name = "Jules", email = "jules@example.com"}]
+dependencies = [
+    "mcp",
+    "pydantic",
+    "numpy",
+    "opencv-python-headless",
+    "pillow",
+    "scikit-image",
+    "scikit-learn",
+    "tqdm"
+]
